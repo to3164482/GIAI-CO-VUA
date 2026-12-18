@@ -1,6 +1,6 @@
 {
   "framework": "vite",
-  "buildCommand": "if [ \"$VERCEL_ENV\" = \"production\" ]; then npx convex deploy --cmd 'npm run build'; else npm run build; fi",
+  "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "rewrites": [
     {
