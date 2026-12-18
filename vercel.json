@@ -1,0 +1,23 @@
+{
+  "framework": "vite",
+  "buildCommand": "if [ \"$VERCEL_ENV\" = \"production\" ]; then npx convex deploy --cmd 'npm run build'; else npm run build; fi",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/dang-ky",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/tra-cuu",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/danh-sach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/index.html"
+    }
+  ]
+}
